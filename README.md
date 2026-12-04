@@ -15,3 +15,5 @@ Cloudflare Workers · Next.js · TypeScript · Python · Node.js · Telegram Bot
 ## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/sinabourbour)
+
+⭐ Thanks for stopping by!
